@@ -1,15 +1,11 @@
 (() => {
-  const photos = [
-    {key: 'samokat', caption: 'Самокат — event-фотосъёмка'},
-    {key: 'event', caption: 'Арх Москва — фотосъёмка выставки'},
-  ];
-  // Shared photo collection uses the actual two photographs supplied in the mockup.
-  document.querySelectorAll('.service.landscape .service-media').forEach((gallery, galleryIndex) => {
+  document.querySelectorAll('.service.landscape [data-service-media]').forEach(gallery => {
+    const {photos} = serviceMedia[gallery.dataset.serviceMedia];
     gallery.classList.add('photo-gallery');
     gallery.setAttribute('role', 'region');
     gallery.setAttribute('aria-label', 'Фотогалерея проектов NEIR MEDIA');
-    let current = galleryIndex % photos.length;
-    gallery.innerHTML = `<div class="photo-slides">${photos.map((photo, i) => `<figure class="photo-slide" ${i !== current ? 'hidden' : ''}>${art(photo.key, 'wide', photo.caption)}<figcaption>${photo.caption}</figcaption></figure>`).join('')}</div><div class="gallery-control" aria-label="Выбор фотографии">${photos.map((photo, i) => `<button type="button" aria-label="${photo.caption}" aria-pressed="${i === current}" data-photo="${i}"></button>`).join('')}</div><span class="sr-only photo-status" aria-live="polite"></span>`;
+    let current = 0;
+    gallery.innerHTML = `<div class="photo-slides">${photos.map((photo, i) => `<figure class="photo-slide" ${i !== current ? 'hidden' : ''}><img src="public/cases/${photo.file}" alt="${photo.caption}" loading="lazy" decoding="async"><figcaption>${photo.caption}</figcaption></figure>`).join('')}</div><div class="gallery-control" aria-label="Выбор фотографии">${photos.map((photo, i) => `<button type="button" aria-label="${photo.caption}" aria-pressed="${i === current}" data-photo="${i}"></button>`).join('')}</div><span class="sr-only photo-status" aria-live="polite"></span>`;
     const select = index => {
       current = (index + photos.length) % photos.length;
       gallery.dataset.index = current;
@@ -33,9 +29,8 @@
     select(current);
   });
 
-  const videos = ['video-1.mp4', 'video-2.mp4', 'video-3.mov', 'video-5.mp4', 'video-6.mp4', 'video-7.mp4'];
   const players = [];
-  function createCarousel(container, start = 0) {
+  function createCarousel(container, videos) {
     container.classList.add('reel-carousel');
     container.setAttribute('role', 'region');
     container.setAttribute('aria-label', 'Видеокарусель NEIR MEDIA');
@@ -46,7 +41,7 @@
     const playback = container.querySelector('.reel-playback');
     const sound = container.querySelector('.reel-sound');
     const parentDetails = container.closest('details');
-    let index = start % videos.length;
+    let index = 0;
     let visible = false;
     let userPaused = false;
     const allowed = () => visible && !document.hidden && (!parentDetails || parentDetails.open);
@@ -67,7 +62,8 @@
         video.defaultMuted = true;
         video.playsInline = true;
         video.preload = 'metadata';
-        video.dataset.source = window.NEIR_MEDIA_URL(videos[key]);
+        video.dataset.source = `public/cases/${videos[key]}.mp4`;
+        video.poster = `public/cases/${videos[key]}.webp`;
         video.addEventListener('ended', () => { if (video === active) select(index + 1); });
         video.addEventListener('play', () => { if (video === active) updatePlayback(); });
         video.addEventListener('pause', () => { if (video === active) updatePlayback(); });
@@ -172,9 +168,23 @@
     players.push({get video() { return active; }, mute});
     select(index);
   }
-  document.querySelectorAll('.service:not(.landscape) .service-media').forEach((container, i) => createCarousel(container, i));
-  document.querySelectorAll('.offer-art').forEach((container, i) => createCarousel(container, i + 3));
-  // The full story collection is initialized separately below.
+  document.querySelectorAll('.service:not(.landscape) [data-service-media]').forEach(container => {
+    const {videos} = serviceMedia[container.dataset.serviceMedia];
+    if (videos.length >= 3) {
+      createCarousel(container, videos);
+      return;
+    }
+    container.classList.add('service-video-examples');
+    container.innerHTML = videos.map(file => `<video src="public/cases/${file}.mp4" poster="public/cases/${file}.webp" controls playsinline preload="none" aria-label="${esc(container.dataset.serviceMedia)} — пример работы NEIR MEDIA"></video>`).join('');
+    container.closest('details').addEventListener('toggle', event => {
+      if (!event.currentTarget.open) container.querySelectorAll('video').forEach(video => video.pause());
+    });
+  });
+  const offerVideos = {
+    animation: ['alma-pilot', 'bubble-mrak', 'bubble-grom-file'],
+    pet: ['lai-lai-story', 'lai-lai-character', 'lai-lai-city'],
+  };
+  document.querySelectorAll('.offer-art').forEach(container => createCarousel(container, offerVideos[container.dataset.art]));
 
   const hero = document.querySelector('.hero-video');
   const heroSection = document.querySelector('.hero');
@@ -308,11 +318,11 @@
 // Full, scrollable collection: every film has its own card, only the selected film plays.
 (() => {
   const gallery = document.querySelector('#video-gallery');
-  const files = ['video-1.mp4','video-2.mp4','video-3.mov','video-5.mp4','video-6.mp4','video-7.mp4'];
+  const files = ['video-1.mp4','video-2.mp4','video-3.mov','video-6.mp4'];
   gallery.className = 'stories-carousel';
   gallery.setAttribute('role', 'region');
   gallery.setAttribute('aria-label', 'Видео и визуальные истории');
-  gallery.innerHTML = `<div class="stories-track" tabindex="0" aria-label="Карусель видео. Используйте стрелки влево и вправо">${files.map((file,i)=>`<article class="story-card" data-story="${i}"><div class="story-stage"><video data-src="${window.NEIR_MEDIA_URL(file)}" muted playsinline preload="metadata" aria-label="Визуальная история ${i+1}"></video><button type="button" class="story-select" aria-label="Выбрать видео ${i+1}" aria-pressed="false"><span class="play-icon" aria-hidden="true">▶</span></button><div class="story-controls"><button type="button" class="story-play" aria-label="Приостановить видео">Ⅱ</button><button type="button" class="story-sound">Звук выкл.</button></div><p class="story-error" hidden>Не удалось загрузить видео. <a href="${window.NEIR_MEDIA_URL(file)}" target="_blank" rel="noopener">Открыть ролик</a></p></div><p class="story-label">NEIR MEDIA / ${String(i+1).padStart(2,'0')}</p></article>`).join('')}</div><div class="stories-nav"><button type="button" class="stories-prev" aria-label="Предыдущее видео"><i class="corner-icon" aria-hidden="true"></i></button><span class="stories-status" aria-live="polite">01 / 06</span><button type="button" class="stories-next" aria-label="Следующее видео"><i class="corner-icon" aria-hidden="true"></i></button></div>`;
+  gallery.innerHTML = `<div class="stories-track" tabindex="0" aria-label="Карусель видео. Используйте стрелки влево и вправо">${files.map((file,i)=>`<article class="story-card" data-story="${i}"><div class="story-stage"><video data-src="${window.NEIR_MEDIA_URL(file)}" muted playsinline preload="metadata" aria-label="Визуальная история ${i+1}"></video><button type="button" class="story-select" aria-label="Выбрать видео ${i+1}" aria-pressed="false"><span class="play-icon" aria-hidden="true">▶</span></button><div class="story-controls"><button type="button" class="story-play" aria-label="Приостановить видео">Ⅱ</button><button type="button" class="story-sound">Звук выкл.</button></div><p class="story-error" hidden>Не удалось загрузить видео. <a href="${window.NEIR_MEDIA_URL(file)}" target="_blank" rel="noopener">Открыть ролик</a></p></div><p class="story-label">NEIR MEDIA / ${String(i+1).padStart(2,'0')}</p></article>`).join('')}</div><div class="stories-nav"><button type="button" class="stories-prev" aria-label="Предыдущее видео"><i class="corner-icon" aria-hidden="true"></i></button><span class="stories-status" aria-live="polite">01 / ${String(files.length).padStart(2,'0')}</span><button type="button" class="stories-next" aria-label="Следующее видео"><i class="corner-icon" aria-hidden="true"></i></button></div>`;
   const track = gallery.querySelector('.stories-track');
   const cards = [...gallery.querySelectorAll('.story-card')];
   const media = cards.map(card=>card.querySelector('video'));

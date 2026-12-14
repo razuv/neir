@@ -66,23 +66,19 @@ window.NEIR_DEFAULTS={
       "section": "offers"
     },
     "t0017": {
-      "text": "Запустим короткий анимационный сериал из 30 серий под ключ для соцсетей, рекламы, digital-кампании, музыкального релиза, выставки или продвижения продукта.",
-      "section": "offers"
-    },
-    "t0018": {
-      "text": "от 399 000 ₽",
+      "text": "Придумаем персонажа и выпустим 21 короткую серию для бренда, продукта или релиза.",
       "section": "offers"
     },
     "t0019": {
-      "text": "от 199 000 ₽",
+      "text": "200 000 ₽",
       "section": "offers"
     },
     "t0020": {
-      "text": "Заказать анимационный сериал ",
+      "text": "Посмотреть состав сериала",
       "section": "offers"
     },
     "t0021": {
-      "text": "Спецусловие действует на первый проект.",
+      "text": "При заказе сериала в течение 30 дней после тест-пакета его стоимость засчитывается в оплату.",
       "section": "offers"
     },
     "t0022": {
@@ -90,7 +86,7 @@ window.NEIR_DEFAULTS={
       "section": "offers"
     },
     "t0023": {
-      "text": "Идея, концепция персонажей, сценарная структура, 30 коротких серий, AI / анимационный продакшн, монтаж, титры и адаптация под вертикальный формат.",
+      "text": "Персонаж, сценарии и раскадровки для 21 серии, озвучка, титры, музыка, версии 9:16 и 1:1, два круга правок, исходники и права на использование.",
       "section": "offers"
     },
     "t0024": {
@@ -114,15 +110,11 @@ window.NEIR_DEFAULTS={
       "section": "offers"
     },
     "t0029": {
-      "text": "350 000 ₽",
+      "text": "По смете",
       "section": "offers"
     },
     "t0030": {
       "text": "Обсудить социальный спецпроект ",
-      "section": "offers"
-    },
-    "t0031": {
-      "text": "300 000 ₽ — продакшн и работа команды, 50 000 ₽ — помощь приюту.",
       "section": "offers"
     },
     "t0032": {
@@ -209,14 +201,6 @@ window.NEIR_DEFAULTS={
       "text": "от 99 000 ₽",
       "section": "cases"
     },
-    "t0053": {
-      "text": "AI",
-      "section": "cases"
-    },
-    "t0054": {
-      "text": "HUMAN IDEAS. NEW TOOLS.",
-      "section": "cases"
-    },
     "t0055": {
       "text": "УЧИМСЯ. СОЗДАЁМ. РАСТЁМ.",
       "section": "academy"
@@ -258,100 +242,12 @@ window.NEIR_DEFAULTS={
       "section": "academy"
     },
     "t0065": {
-      "text": "Узнать о курсе ",
+      "text": "Посмотреть программу и тарифы",
       "section": "academy"
     },
     "t0066": {
       "text": "Оставить заявку ",
       "section": "academy"
-    },
-    "t0067": {
-      "text": "NEIR MEDIA В ЦИФРАХ",
-      "section": "about"
-    },
-    "t0068": {
-      "text": "Опыт, который превращается",
-      "section": "about"
-    },
-    "t0069": {
-      "text": "в результат",
-      "section": "about"
-    },
-    "t0070": {
-      "text": "300+",
-      "section": "about"
-    },
-    "t0071": {
-      "text": "запусков продуктов, событий",
-      "section": "about"
-    },
-    "t0072": {
-      "text": "и контентных кампаний",
-      "section": "about"
-    },
-    "t0073": {
-      "text": "500 млн+",
-      "section": "about"
-    },
-    "t0074": {
-      "text": "охватов в собственных",
-      "section": "about"
-    },
-    "t0075": {
-      "text": "и партнёрских проектах",
-      "section": "about"
-    },
-    "t0076": {
-      "text": "100 000+",
-      "section": "about"
-    },
-    "t0077": {
-      "text": "подписчиков в собственном",
-      "section": "about"
-    },
-    "t0078": {
-      "text": "pet-media проекте",
-      "section": "about"
-    },
-    "t0079": {
-      "text": "25+",
-      "section": "about"
-    },
-    "t0080": {
-      "text": "специалистов в команде",
-      "section": "about"
-    },
-    "t0081": {
-      "text": "и пуле продакшна",
-      "section": "about"
-    },
-    "t0082": {
-      "text": "11 лет",
-      "section": "about"
-    },
-    "t0083": {
-      "text": "в маркетинге, продюсировании",
-      "section": "about"
-    },
-    "t0084": {
-      "text": "и digital",
-      "section": "about"
-    },
-    "t0085": {
-      "text": "360°",
-      "section": "about"
-    },
-    "t0086": {
-      "text": "полный цикл: от стратегии",
-      "section": "about"
-    },
-    "t0087": {
-      "text": "до публикационных материалов",
-      "section": "about"
-    },
-    "t0088": {
-      "text": "Один проект — много форматов. Собираем визуальную систему для сайта, соцсетей, рекламы, PR и продаж.",
-      "section": "about"
     },
     "t0089": {
       "text": "ОСНОВАТЕЛЬ NEIR MEDIA",
@@ -470,19 +366,19 @@ window.NEIR_DEFAULTS={
       "section": "contact"
     },
     "t0118": {
-      "text": "Я согласен на обработку персональных данных и принимаю ",
+      "text": "Я даю ",
       "section": "contact"
     },
     "t0119": {
-      "text": "Политику конфиденциальности",
+      "text": "согласие на обработку персональных данных",
       "section": "contact"
     },
     "t0120": {
-      "text": "Подготовить заявку по email ",
+      "text": "Отправить заявку",
       "section": "contact"
     },
     "t0121": {
-      "text": "Откроется почтовое приложение с готовой заявкой.",
+      "text": "Свяжемся с вами, чтобы обсудить задачу.",
       "section": "contact"
     },
     "t0122": {
@@ -490,11 +386,11 @@ window.NEIR_DEFAULTS={
       "section": "footer"
     },
     "t0123": {
-      "text": "Политика конфиденциальности",
+      "text": "Политика обработки персональных данных",
       "section": "footer"
     },
     "t0124": {
-      "text": "Обработка персональных данных",
+      "text": "Согласие на обработку данных",
       "section": "footer"
     },
     "t0125": {
@@ -536,6 +432,30 @@ window.NEIR_DEFAULTS={
     "t0134": {
       "text": "Заявка ",
       "section": "footer"
+    },
+    "t0141": {
+      "text": "Тест-пакет",
+      "section": "services"
+    },
+    "t0142": {
+      "text": "AI-ролики для рекламы и соцсетей. Разработаем сценарии, соберём ролики в едином визуальном стиле и подготовим версии для размещения.",
+      "section": "services"
+    },
+    "t0137": {
+      "text": "Смета фиксируется после подписания",
+      "section": "services"
+    },
+    "t0138": {
+      "text": "Дата сдачи указана в договоре",
+      "section": "services"
+    },
+    "t0139": {
+      "text": "Один круг правок",
+      "section": "services"
+    },
+    "t0140": {
+      "text": "Обсудить тест-пакет",
+      "section": "services"
     }
   },
   "cases": [
@@ -543,37 +463,22 @@ window.NEIR_DEFAULTS={
       "id": "case-1",
       "title": "Лай Лай Лэнд",
       "tags": "Pet media / UGC / Видео / AI",
-      "description": "Медиа-проект с аудиторией 90 000+ подписчиков и 200 000 000+ охватов. Развиваем платформу через видео, UGC, интеграции, AI-контент, комьюнити и офлайн-активности.",
+      "description": "Собственный проект NEIR MEDIA о домашних животных. Для него команда выпускает видео, UGC и AI-ролики, работает с партнёрскими интеграциями и сообществом.",
       "result": "Собственный медиа-актив с сильной аудиторией и опытом продвижения B2C-проектов.",
       "crop": "pet",
-      "media": []
-    },
-    {
-      "id": "case-2",
-      "title": "Самокат",
-      "tags": "Event / Фото / Репортаж",
-      "description": "Серия съёмок мероприятий для event-направления бренда: репортаж, атмосфера, команда, гости и детали.",
-      "result": "Готовая визуальная база для PR, соцсетей и внутренней коммуникации.",
-      "crop": "samokat",
-      "media": []
-    },
-    {
-      "id": "case-3",
-      "title": "X5 Tech",
-      "tags": "IT / Подкасты / Видео / B2B",
-      "description": "Производство серии видеоподкастов для IT-направления: подготовка съёмки, визуальная подача, запись, монтаж и материалы для digital-площадок.",
-      "result": "Контент для профессиональной аудитории и усиления экспертного образа бренда.",
-      "crop": "",
-      "media": []
-    },
-    {
-      "id": "case-4",
-      "title": "Росатом",
-      "tags": "Event / Видео / Фото / Наука",
-      "description": "Фото- и видеосопровождение научного события: съёмка, ролики для экранов, визуальные материалы для отчётности и коммуникации.",
-      "result": "Комплексный контент для события федерального уровня.",
-      "crop": "",
-      "media": []
+      "media": [
+        {
+          "type": "video",
+          "url": "public/cases/lai-lai-land.mp4",
+          "poster": "public/cases/lai-lai-land.webp",
+          "name": "lai-lai-land.mp4",
+          "alt": "AI-ролик «Лайк»"
+        }
+      ],
+      "slug": "lai-lai-land",
+      "result_1": "",
+      "result_2": "",
+      "source_note": ""
     },
     {
       "id": "case-5",
@@ -582,7 +487,150 @@ window.NEIR_DEFAULTS={
       "description": "Создание AI- и анимационных видеороликов для продвижения сериального и комикс-контента.",
       "result": "Короткие вовлекающие видео для продвижения героев, историй и сериального контента.",
       "crop": "",
-      "media": []
+      "media": [
+        {
+          "type": "video",
+          "url": "public/cases/bubble-grom.mp4",
+          "poster": "public/cases/bubble-grom.webp",
+          "name": "bubble-grom.mp4",
+          "alt": "Промо «Майор Гром»"
+        },
+        {
+          "type": "video",
+          "url": "public/cases/bubble-furia.mp4",
+          "poster": "public/cases/bubble-furia.webp",
+          "name": "bubble-furia.mp4",
+          "alt": "Промо «Красная Фурия»"
+        },
+        {
+          "type": "video",
+          "url": "public/cases/bubble-doctor.mp4",
+          "poster": "public/cases/bubble-doctor.webp",
+          "name": "bubble-doctor.mp4",
+          "alt": "Промо «Чумной Доктор»"
+        },
+        {
+          "type": "video",
+          "url": "public/cases/bubble-grom-file.mp4",
+          "poster": "public/cases/bubble-grom-file.webp",
+          "name": "bubble-grom-file.mp4",
+          "alt": "Промо «Майор Гром» с досье на героя"
+        },
+        {
+          "type": "video",
+          "url": "public/cases/bubble-mrak.mp4",
+          "poster": "public/cases/bubble-mrak.webp",
+          "name": "bubble-mrak.mp4",
+          "alt": "Анимационное промо «Мрак»"
+        }
+      ],
+      "slug": "bubble",
+      "result_1": "",
+      "result_2": "",
+      "source_note": ""
+    },
+    {
+      "id": "case-10",
+      "title": "Концерты и мероприятия",
+      "tags": "Концерты / Aftermovie / Backstage",
+      "description": "Показываем атмосферу события, артистов, гостей, масштаб площадки и детали. В подборке — репортаж, интервью и тизеры L’BEACHES и Los Pollos.",
+      "result": "Съёмка, монтаж и материалы для продвижения проекта после мероприятия.",
+      "crop": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "public/cases/the-trends-photo.webp",
+          "name": "the-trends-photo.webp",
+          "alt": "Фото с мероприятия The Trends"
+        },
+        {
+          "type": "video",
+          "url": "public/cases/event-interview.mp4",
+          "poster": "public/cases/event-interview.webp",
+          "name": "event-interview.mp4",
+          "alt": "Интервью на мероприятии"
+        },
+        {
+          "type": "video",
+          "url": "public/cases/event-aftermovie.mp4",
+          "poster": "public/cases/event-aftermovie.webp",
+          "name": "event-aftermovie.mp4",
+          "alt": "Ролик с мероприятия"
+        },
+        {
+          "type": "video",
+          "url": "public/cases/events-lbeaches.mp4",
+          "poster": "public/cases/events-lbeaches.webp",
+          "name": "events-lbeaches.mp4",
+          "alt": "Тизер L’BEACHES"
+        },
+        {
+          "type": "video",
+          "url": "public/cases/events-los-pollos.mp4",
+          "poster": "public/cases/events-los-pollos.webp",
+          "name": "events-los-pollos.mp4",
+          "alt": "Тизер Los Pollos"
+        }
+      ],
+      "slug": "events",
+      "result_1": "",
+      "result_2": "",
+      "source_note": ""
+    },
+    {
+      "id": "case-3",
+      "title": "X5 Tech",
+      "tags": "IT / Подкасты / Видео / B2B",
+      "description": "Производство серии видеоподкастов для IT-направления: подготовка съёмки, визуальная подача, запись, монтаж и материалы для digital-площадок.",
+      "result": "Контент для профессиональной аудитории и усиления экспертного образа бренда.",
+      "crop": "",
+      "media": [
+        {
+          "type": "video",
+          "url": "public/cases/x5-tech-itea.mp4",
+          "poster": "public/cases/x5-tech-itea.webp",
+          "name": "x5-tech-itea.mp4",
+          "alt": "Фрагмент видеоподкаста ITea для X5 Tech"
+        }
+      ],
+      "slug": "x5-tech",
+      "result_1": "",
+      "result_2": "",
+      "source_note": ""
+    },
+    {
+      "id": "case-2",
+      "title": "Самокат",
+      "tags": "Event / Фото / Репортаж",
+      "description": "Серия съёмок мероприятий для event-направления бренда: репортаж, атмосфера, команда, гости и детали.",
+      "result": "Готовая визуальная база для PR, соцсетей и внутренней коммуникации.",
+      "crop": "samokat",
+      "media": [],
+      "slug": "samokat",
+      "result_1": "",
+      "result_2": "",
+      "source_note": ""
+    },
+    {
+      "id": "case-4",
+      "title": "Росатом",
+      "tags": "Event / Видео / Фото / Наука",
+      "description": "Фото- и видеосопровождение научного события: съёмка, ролики для экранов, визуальные материалы для отчётности и коммуникации.",
+      "result": "Комплексный контент для события федерального уровня.",
+      "crop": "",
+      "media": [
+        {
+          "type": "video",
+          "url": "public/cases/rosatom-obninsk-promo.mp4",
+          "poster": "public/cases/rosatom-obninsk-promo.webp",
+          "name": "rosatom-obninsk-promo.mp4",
+          "alt": "Проморолик о Неделе науки в Обнинске"
+        }
+      ],
+      "slug": "rosatom",
+      "result_1": "",
+      "result_2": "",
+      "source_note": ""
     },
     {
       "id": "case-6",
@@ -591,16 +639,24 @@ window.NEIR_DEFAULTS={
       "description": "Продвижение выставочного проекта через UGC-блогеров, фото, видео и AI-ролики для digital-кампании.",
       "result": "Контентная база для продвижения и усиления digital-присутствия выставки.",
       "crop": "",
-      "media": []
+      "media": [],
+      "slug": "mars",
+      "result_1": "",
+      "result_2": "",
+      "source_note": ""
     },
     {
       "id": "case-7",
       "title": "RARA / МАРФА",
       "tags": "Музыка / Артисты / Продюсирование",
       "description": "От разработки образа артиста и концепции до подбора команды и производства материалов для медиа, соцсетей, релизов и сниппетов.",
-      "result": "Визуальный образ и контентная система для продвижения артистов. Старт — от 100 000 ₽.",
+      "result": "Подготовили визуальный образ и материалы для продвижения артистов и релизов.",
       "crop": "",
-      "media": []
+      "media": [],
+      "slug": "rara-marfa",
+      "result_1": "",
+      "result_2": "",
+      "source_note": ""
     },
     {
       "id": "case-8",
@@ -609,7 +665,18 @@ window.NEIR_DEFAULTS={
       "description": "Съёмка международной научной конференции и персональная доставка фотографий участникам через Telegram-бот.",
       "result": "Участники быстро получили персональные фотографии, организаторы — материалы для отчётности и коммуникации.",
       "crop": "",
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "url": "public/cases/hse-april-conference.webp",
+          "name": "hse-april-conference.webp",
+          "alt": "Фото с Апрельской научной конференции ВШЭ"
+        }
+      ],
+      "slug": "hse",
+      "result_1": "",
+      "result_2": "",
+      "source_note": ""
     },
     {
       "id": "case-9",
@@ -618,16 +685,207 @@ window.NEIR_DEFAULTS={
       "description": "Съёмка выставочной активности: стенды, пространство, участники и детали.",
       "result": "Визуальный архив события для PR, отчётности и партнёров.",
       "crop": "event",
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "url": "public/cases/arch-moscow-aluminium.webp",
+          "name": "arch-moscow-aluminium.webp",
+          "alt": "Репортаж с выставки «Арх Москва» для Алюминиевой Ассоциации"
+        }
+      ],
+      "slug": "arch-moscow",
+      "result_1": "",
+      "result_2": "",
+      "source_note": ""
     },
     {
-      "id": "case-10",
-      "title": "Концерты и мероприятия",
-      "tags": "Концерты / Aftermovie / Backstage",
-      "description": "Показываем атмосферу события, артистов, гостей, эмоции, масштаб площадки и детали.",
-      "result": "Съёмка, монтаж и материалы для продвижения проекта после мероприятия.",
+      "id": "case-11",
+      "slug": "spets",
+      "title": "SPETS",
+      "tags": "AI / Рекламная интеграция",
+      "description": "Для рекламной интеграции SPETS команда совместила живую съёмку с AI. Первую сцену с клещом сгенерировали отдельно и смонтировали с основным видео. Второй ролик пересобрали с помощью AI по референсу.",
+      "result": "Рекламный ролик с AI-вставкой.",
       "crop": "",
-      "media": []
+      "result_1": "",
+      "result_2": "",
+      "source_note": "",
+      "media": [
+        {
+          "type": "video",
+          "url": "public/cases/spets.mp4",
+          "poster": "public/cases/spets.webp",
+          "name": "spets.mp4",
+          "alt": "Рекламная интеграция SPETS"
+        },
+        {
+          "type": "video",
+          "url": "public/cases/spets-ai-variation.mp4",
+          "poster": "public/cases/spets-ai-variation.webp",
+          "name": "spets-ai-variation.mp4",
+          "alt": "AI-версия второго ролика для SPETS"
+        }
+      ]
+    },
+    {
+      "id": "case-12",
+      "slug": "music-backstage",
+      "title": "Музыкальный продакшн",
+      "tags": "Музыка / Backstage / Фото",
+      "description": "Кадры со съёмочной площадки музыкального проекта NEIR MEDIA.",
+      "result": "Сняли бэкстейдж работы команды.",
+      "crop": "",
+      "result_1": "",
+      "result_2": "",
+      "source_note": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "public/cases/music-backstage-1.webp",
+          "name": "music-backstage-1.webp",
+          "alt": "Монитор на съёмочной площадке"
+        },
+        {
+          "type": "image",
+          "url": "public/cases/music-backstage-2.webp",
+          "name": "music-backstage-2.webp",
+          "alt": "Съёмка музыкального проекта"
+        }
+      ]
+    },
+    {
+      "id": "case-13",
+      "slug": "alma",
+      "title": "Алмик и маленькие чудеса",
+      "tags": "AI / Анимация / Пилот",
+      "description": "Для компании АЛМА разработали концепцию короткого сериала для семей, в которых растут дети с РАС. Истории строятся вокруг бытовых ситуаций и способов помочь ребёнку выразить свои желания.",
+      "result": "Подготовили персонажей, сценарную систему и пилотный эпизод.",
+      "crop": "",
+      "result_1": "",
+      "result_2": "",
+      "source_note": "",
+      "media": [
+        {
+          "type": "video",
+          "url": "public/cases/alma-pilot.mp4",
+          "poster": "public/cases/alma-pilot.webp",
+          "name": "alma-pilot.mp4",
+          "alt": "Пилотная серия «Алмик и маленькие чудеса»"
+        },
+        {
+          "type": "image",
+          "url": "public/cases/alma-family-concept.webp",
+          "name": "alma-family-concept.webp",
+          "alt": "Концепт семьи Миши"
+        },
+        {
+          "type": "image",
+          "url": "public/cases/alma-misha-character.webp",
+          "name": "alma-misha-character.webp",
+          "alt": "Лист персонажа Миши с ракурсами и эмоциями"
+        },
+        {
+          "type": "image",
+          "url": "public/cases/alma-forest-concept.webp",
+          "name": "alma-forest-concept.webp",
+          "alt": "Концепт лесной локации с Алмиком"
+        },
+        {
+          "type": "image",
+          "url": "public/cases/alma-almik-character.webp",
+          "name": "alma-almik-character.webp",
+          "alt": "Алмик, персонаж сериала"
+        },
+        {
+          "type": "image",
+          "url": "public/cases/alma-home-concept.webp",
+          "name": "alma-home-concept.webp",
+          "alt": "Концепт интерьера дома семьи"
+        },
+        {
+          "type": "image",
+          "url": "public/cases/alma-alexey-character.webp",
+          "name": "alma-alexey-character.webp",
+          "alt": "Модельный лист Алексея, папы Миши"
+        },
+        {
+          "type": "image",
+          "url": "public/cases/alma-marina-character.webp",
+          "name": "alma-marina-character.webp",
+          "alt": "Модельный лист Марины, мамы Миши"
+        },
+        {
+          "type": "image",
+          "url": "public/cases/alma-pond-concept.webp",
+          "name": "alma-pond-concept.webp",
+          "alt": "Концепт пруда в сказочном мире Алмика"
+        }
+      ]
+    },
+    {
+      "id": "case-14",
+      "slug": "mafia",
+      "title": "Мафия",
+      "tags": "AI / Анимация / Пилот",
+      "description": "Концепция мини-сериала о закрытой игре в петербургском бутик-отеле. По сюжету после исчезновения одного из гостей игровые роли становятся реальными.",
+      "result": "Разработали персонажей и подготовили пилотную серию.",
+      "crop": "",
+      "result_1": "",
+      "result_2": "",
+      "source_note": "",
+      "media": [
+        {
+          "type": "video",
+          "url": "public/cases/mafia-pilot.mp4",
+          "poster": "public/cases/mafia-pilot.webp",
+          "name": "mafia-pilot.mp4",
+          "alt": "Пилот мини-сериала «Мафия»"
+        },
+        {
+          "type": "image",
+          "url": "public/cases/mafia-character-concepts.webp",
+          "name": "mafia-character-concepts.webp",
+          "alt": "Концепт персонажей мини-сериала"
+        },
+        {
+          "type": "image",
+          "url": "public/cases/mafia-hotel-concept.webp",
+          "name": "mafia-hotel-concept.webp",
+          "alt": "Персонажи в интерьерах бутик-отеля"
+        },
+        {
+          "type": "image",
+          "url": "public/cases/mafia-character-sheet.webp",
+          "name": "mafia-character-sheet.webp",
+          "alt": "Лист персонажа с ракурсами и эмоциями"
+        },
+        {
+          "type": "image",
+          "url": "public/cases/mafia-woman-character.webp",
+          "name": "mafia-woman-character.webp",
+          "alt": "Лист персонажа мини-сериала с ракурсами и эмоциями"
+        }
+      ]
+    },
+    {
+      "id": "case-15",
+      "slug": "ai-avatar",
+      "title": "Ролик с AI-аватаром",
+      "tags": "AI / Видео / Озвучка",
+      "description": "Пример ролика, для которого команда NEIR MEDIA сгенерировала визуал, аватар и озвучку.",
+      "result": "Готовый вертикальный ролик с цифровым аватаром.",
+      "crop": "",
+      "result_1": "",
+      "result_2": "",
+      "source_note": "",
+      "media": [
+        {
+          "type": "video",
+          "url": "public/cases/ai-avatar-clip.mp4",
+          "poster": "public/cases/ai-avatar-clip.webp",
+          "name": "ai-avatar-clip.mp4",
+          "alt": "Ролик с AI-аватаром и сгенерированной озвучкой"
+        }
+      ]
     }
   ],
   "services": [
@@ -657,7 +915,7 @@ window.NEIR_DEFAULTS={
     ],
     [
       "Event-продакшн",
-      "99 000",
+      "149 000",
       "Снимаем мероприятия под ключ: фото, видео, backstage, отчётные ролики, контент для соцсетей, PR, партнёров и участников.",
       "Форумы|Конференции|Выставки|Презентации|Корпоративные мероприятия|Бренд-ивенты|Концерты|Фестивали|Закрытые мероприятия|Научные события|Культурные события",
       "Заказать Event-съёмку",
@@ -666,26 +924,34 @@ window.NEIR_DEFAULTS={
     [
       "Контент-день",
       "149 000",
-      "За один съёмочный день создаём набор фото и видео для соцсетей, рекламы, сайта, PR и регулярного продвижения.",
+      "За один съёмочный день создаём 12–20 единиц контента на месяц: сценарии, фото, короткие видео и монтаж.",
       "Подготовка идеи|Мудборд|Съёмочный план|Фото|Короткие видео|Монтаж|Адаптация под соцсети|Готовые материалы",
       "Запланировать контент-день",
       "samokat"
     ],
     [
       "Спецпроекты",
-      "149 000",
+      "199 000",
       "Разрабатываем и производим нестандартные контентные проекты для брендов, артистов, выставок, релизов, запусков и digital-кампаний.",
       "UGC с блогерами|Инфлюенсеры|Контент под запуск|Креативные кампании|AI-ролики|Digital-активации|Бренд-интеграции|Промокампании",
       "Обсудить спецпроект",
       "woman"
     ],
     [
-      "Контент-стратегия",
-      "99 000",
-      "Помогаем бренду, артисту или проекту понять, какой контент нужен для продвижения, позиционирования, продаж и регулярной коммуникации с аудиторией.",
-      "Аудит контента|Анализ аудитории|Позиционирование|Контент-направления|Визуальные референсы|Идеи рубрик|План производства|Сценарные направления",
-      "Заказать стратегию",
+      "Сайты и digital",
+      "149 000",
+      "Проектируем и запускаем лендинги, сайты услуг, корпоративные сайты и мини-приложения. Подключаем формы, аналитику и базовое SEO.",
+      "Лендинг|Сайт услуг|Корпоративный сайт|Мини-приложение|SEO-поддержка",
+      "Посмотреть услуги digital",
       "event"
+    ],
+    [
+      "Подкасты",
+      "149 000",
+      "Снимаем выпуск на три камеры, записываем звук, монтируем и готовим четыре вертикальных фрагмента.",
+      "Три камеры|Запись звука|Монтаж|Вертикальные фрагменты",
+      "Обсудить подкаст",
+      "woman"
     ]
   ],
   "audiences": [

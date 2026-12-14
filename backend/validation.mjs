@@ -16,12 +16,16 @@ export function validateContent(value,apiOrigin='') {
   const ids=new Set();
   for(const c of value.cases) {
     if(!c||!string(c.id,100)||!c.id||ids.has(c.id)||!string(c.title,200)||!c.title.trim()||!string(c.tags,500)||!string(c.description)||!string(c.result)||!string(c.crop,30))throw Error('Проверьте поля кейсов.');
+    if (c.slug !== undefined && !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(c.slug)) throw Error('Некорректный адрес кейса.');
+    for (const key of ['result_1','result_2','source_note']) {
+      if (c[key] !== undefined && !string(c[key],1000)) throw Error('Некорректный результат кейса.');
+    }
     ids.add(c.id);
     if(!Array.isArray(c.media)||c.media.length>40)throw Error('Не больше 40 медиа в одном кейсе.');
-    for(const m of c.media)if(!m||!['image','video'].includes(m.type)||!safeURL(m.url,apiOrigin)||!string(m.name,250)||!string(m.alt,500))throw Error('Некорректный медиафайл.');
+    for(const m of c.media)if(!m||!['image','video'].includes(m.type)||!safeURL(m.url,apiOrigin)||!string(m.name,250)||!string(m.alt,500)||(m.poster!==undefined&&!safeURL(m.poster,apiOrigin)))throw Error('Некорректный медиафайл.');
   }
-  for(const [name,count] of [['services',7],['audiences',9],['reasons',7],['steps',5]]) {
-    if(!Array.isArray(value[name])||value[name].length!==count||value[name].some(row=>!Array.isArray(row)||row.some(v=>!string(v))))throw Error(`Некорректный раздел ${name}.`);
+  for(const [name,count] of [['services',[7,8]],['audiences',9],['reasons',7],['steps',5]]) {
+    if(!Array.isArray(value[name])||!(Array.isArray(count)?count:[count]).includes(value[name].length)||value[name].some(row=>!Array.isArray(row)||row.some(v=>!string(v))))throw Error(`Некорректный раздел ${name}.`);
   }
   if(value.services.some(row=>row.length!==6)||value.audiences.some(row=>row.length!==2)||value.reasons.some(row=>row.length!==2)||value.steps.some(row=>row.length!==2))throw Error('Некорректная структура разделов.');
   const crops=['','woman','chicken','samokat','event','side','pet'];
