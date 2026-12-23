@@ -54,7 +54,7 @@ dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoun
 $$('[data-case]').forEach(b=>b.addEventListener('click',()=>{
  const c=cmsCases[Number(b.dataset.case)];
  const media=(c.media||[]).map(m=>m.type==='image'?`<figure><img src="${esc(m.url)}" alt="${esc(m.alt||c.title)}" loading="lazy"><figcaption>${esc(m.alt)}</figcaption></figure>`:`<figure><video src="${esc(m.url)}" controls playsinline preload="none" ${m.poster?`poster="${esc(m.poster)}"`:''} aria-label="${esc(m.alt||c.title)}"></video><figcaption>${esc(m.alt)}</figcaption></figure>`).join('');
- showDialog(`<p class="eyebrow">${esc(c.tags)}</p><h2>${esc(c.title)}</h2><p>${esc(c.description)}</p><div class="case-media-list">${media}</div><h3>Результат</h3><p>${esc(c.result)}</p>${caseMetrics(c)}<a class="button" href="#contact" data-service="${esc('Проект, похожий на '+c.title)}">Хочу похожий проект <i></i></a>`);
+ showDialog(`<p class="eyebrow">${esc(c.tags)}</p><h2 id="case-dialog-title" tabindex="-1" autofocus>${esc(c.title)}</h2><p>${esc(c.description)}</p><div class="case-media-list">${media}</div><h3>Результат</h3><p>${esc(c.result)}</p>${caseMetrics(c)}<a class="button" href="#contact" data-service="${esc('Проект, похожий на '+c.title)}">Хочу похожий проект <i></i></a>`);
  track('case_click',{case:c.title});
 }));
 dialog.addEventListener('close',()=>$$('video',dialog).forEach(video=>video.pause()));
