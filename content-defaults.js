@@ -886,6 +886,51 @@ window.NEIR_DEFAULTS={
           "alt": "Ролик с AI-аватаром и сгенерированной озвучкой"
         }
       ]
+    },
+    {
+      "id": "case-16",
+      "slug": "image-production",
+      "title": "Имиджевый контент",
+      "tags": "Фото / Видео / Портрет",
+      "description": "Подборка имиджевых кадров с автомобилем и короткого вертикального видео на городской локации.",
+      "result": "Серия портретов и вертикальный ролик для соцсетей.",
+      "crop": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "public/cases/image-shoot-wide.webp",
+          "name": "image-shoot-wide.webp",
+          "alt": "Модель рядом с автомобилем на крытой парковке"
+        },
+        {
+          "type": "image",
+          "url": "public/cases/image-shoot-car.webp",
+          "name": "image-shoot-car.webp",
+          "alt": "Портрет в салоне автомобиля"
+        },
+        {
+          "type": "image",
+          "url": "public/cases/image-shoot-garage.webp",
+          "name": "image-shoot-garage.webp",
+          "alt": "Кадр имиджевой съёмки на парковке"
+        },
+        {
+          "type": "image",
+          "url": "public/cases/image-shoot-portrait.webp",
+          "name": "image-shoot-portrait.webp",
+          "alt": "Портрет через открытое окно автомобиля"
+        },
+        {
+          "type": "video",
+          "url": "public/cases/image-shoot-reel.mp4",
+          "poster": "public/cases/image-shoot-reel.webp",
+          "name": "image-shoot-reel.mp4",
+          "alt": "Вертикальный уличный ролик"
+        }
+      ],
+      "result_1": "",
+      "result_2": "",
+      "source_note": ""
     }
   ],
   "services": [

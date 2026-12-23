@@ -197,9 +197,11 @@ details.is-animating{overflow:clip}.service.is-animating .service-content,.offer
 }
 .brand-mark {
   display: block;
-  width: 28px;
-  height: 28px;
-  object-fit: contain;
+  width: 76px;
+  aspect-ratio: 666.24 / 218.57;
+  background: currentColor;
+  -webkit-mask: url("public/media/logo.svg") center / contain no-repeat;
+  mask: url("public/media/logo.svg") center / contain no-repeat;
 }
 .hero-triangle {
   color: var(--accent);
@@ -231,6 +233,7 @@ details.is-animating{overflow:clip}.service.is-animating .service-content,.offer
   padding-bottom: 14px;
 }
 .service-test-pack[open] > summary > .price {
+  display: block;
   opacity: 1;
   visibility: visible;
 }
@@ -269,6 +272,9 @@ details.is-animating{overflow:clip}.service.is-animating .service-content,.offer
   font: 800 clamp(16px, 2vw, 27px)/1.1 Bounded, Arial, sans-serif;
   white-space: nowrap;
 }
+.case-preview {
+  background: #1b1b1e;
+}
 .case-preview .case-cover-image,
 .case-hover-video {
   position: absolute;
@@ -276,8 +282,8 @@ details.is-animating{overflow:clip}.service.is-animating .service-content,.offer
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center 38%;
+  object-fit: contain;
+  object-position: center;
 }
 .case-hover-video {
   pointer-events: none;
@@ -296,8 +302,7 @@ details.is-animating{overflow:clip}.service.is-animating .service-content,.offer
     gap: 7px;
   }
   .brand-mark {
-    width: 24px;
-    height: 24px;
+    width: 70px;
   }
   .service-test-pack .service-content {
     grid-template-columns: minmax(0, 1fr);
@@ -315,8 +320,7 @@ details.is-animating{overflow:clip}.service.is-animating .service-content,.offer
   gap: 8px;
 }
 .header .brand-mark {
-  width: 24px;
-  height: 24px;
+  width: 76px;
 }
 .header nav,
 .header-cta {
@@ -390,8 +394,7 @@ details.is-animating{overflow:clip}.service.is-animating .service-content,.offer
     font-size: 13px;
   }
   .header .brand-mark {
-    width: 22px;
-    height: 22px;
+    width: 67px;
   }
   .header-cta {
     font-size: 13px;
@@ -435,7 +438,7 @@ details.is-animating{overflow:clip}.service.is-animating .service-content,.offer
   display: block;
   width: 100%;
   aspect-ratio: 9 / 16;
-  object-fit: cover;
+  object-fit: contain;
   border-radius: 6px;
 }
 .test-pack-specs {
@@ -462,7 +465,7 @@ details.is-animating{overflow:clip}.service.is-animating .service-content,.offer
   display: block;
   width: 100%;
   aspect-ratio: 9 / 16;
-  object-fit: cover;
+  object-fit: contain;
 }
 .ai-showcase span {
   position: absolute;
@@ -543,8 +546,7 @@ details.is-animating{overflow:clip}.service.is-animating .service-content,.offer
   font-size: 13px;
 }
 .footer .brand-mark {
-  width: 20px;
-  height: 20px;
+  width: 64px;
 }
 .service-without-media .service-content {
   grid-template-columns: minmax(0, 1fr);

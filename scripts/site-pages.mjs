@@ -20,14 +20,14 @@ function page(title,description,base,content,canonical='') {
   <meta property="og:description" content="${escapeHTML(description)}">
   ${canonical?`<link rel="canonical" href="${escapeHTML(canonical)}">`:''}
   <link rel="stylesheet" href="${base}styles.css">
-  <link rel="icon" href="${base}public/media/neir-mark.svg" type="image/svg+xml">
+  <link rel="icon" href="${base}public/media/logo.svg" type="image/svg+xml">
   <script src="${base}page-links.js" defer></script>
   <script src="${base}case-previews.js" defer></script>
 </head>
 <body>
   <main class="wrap subpage">
     <nav class="subpage-nav" aria-label="Навигация">
-      <a class="logo" href="${base}"><img class="brand-mark" src="${base}public/media/neir-mark.svg" width="28" height="28" alt=""><span>NEIR MEDIA</span></a>
+      <a class="logo" href="${base}" aria-label="NEIR MEDIA — на главную"><span class="brand-mark" aria-hidden="true"></span></a>
       <a href="${base}#services">Услуги</a>
       <a href="${base}cases/">Кейсы</a>
       <a href="${base}academy/">Академия</a>
